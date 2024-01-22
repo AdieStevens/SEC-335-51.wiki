@@ -1,10 +1,10 @@
 Welcome to my Ethical Hacking and Pen Testing Tech Journal! 
 
-# Class Activity's 
+# Class Activities 
 
 # Assignments
 
-# Class Activities
+# Labs
 
 
 
