@@ -1,10 +1,12 @@
 Welcome to my Ethical Hacking and Pen Testing Tech Journal! 
 
-# Class Activities 
+Look below to navigate to the week you would like to choose.
 
-# Assignments
+# Week 1 
 
-# Labs
+
+
+
 
 
 
