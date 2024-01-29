@@ -13,3 +13,7 @@ metagoo_out/mydomainfiles.txt`
 * Exiftool is used for metadata extraction with suppoprt for several filetypes, first you want to go to whaterver directory your saved files from before lie, then, 
   * `sudo exiftool name_of_a_file`
   * `sudo exiftool *.pdf|more`
+* Google Hacking
+* `site:yoursite.com inurl:admins` - This is to find amin only web pages 
+* `site:yoursite.com filetype:pdf` - This outputs companies public pdfs 
+* `"target name" filetype:pdf OR filetype:xlsx OR filetype:docx` - Shows all public documents and pdfs that are associated with that specific name
