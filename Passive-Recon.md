@@ -7,12 +7,11 @@
    *`~$ sudo metagoofil -d champlain.edu -t pdf -l 10 -f
 metagoo_out/mydomainfiles.txt`
 
-* `It will have the following content:
-* #! /bin/bash
-* input = “/home...<Your full location to this file>.../metagoo_out/mydomainfiles.txt”
-* counter=0
-* while read -r line
-* do
-*   curl “${line}” -o “/home...<Your full location to this folder>.../${counter}.pdf”
-*   let counter++
-* done < “${input}"`
+#!/bin/bash
+input="/home/champuser/metagoo_out/mydomainfiles.txt"
+counter=0
+while read -r line
+do
+   curl "${line}" -o "/home/champuser/metagoo_out/${counter}.pdf"
+   let counter++
+done < "${input}"
