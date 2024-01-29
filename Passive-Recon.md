@@ -7,11 +7,9 @@
    *`~$ sudo metagoofil -d champlain.edu -t pdf -l 10 -f
 metagoo_out/mydomainfiles.txt`
 
-`#!/bin/bash
-input="/home/champuser/metagoo_out/mydomainfiles.txt"
-counter=0
-while read -r line
-do
-   curl "${line}" -o "/home/champuser/metagoo_out/${counter}.pdf"
-   let counter++
-done < "${input}"`
+* Metagoofil will not propely download the discovered files just there links. Therefore, this is the script to overcome that. 
+![image](https://github.com/AdieStevens/SEC-335-51/assets/90576946/7b3021ff-6d5f-48d9-a032-9f4004dae891)
+
+* Exiftool is used for metadata extraction with suppoprt for several filetypes, first you want to go to whaterver directory your saved files from before lie, then, 
+  * `sudo exiftool name_of_a_file`
+  * `sudo exiftool *.pdf|more`
