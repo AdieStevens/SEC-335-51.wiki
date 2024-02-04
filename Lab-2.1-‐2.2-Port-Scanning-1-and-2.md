@@ -1,5 +1,7 @@
 # Host Discovery 1 Overview 
 
+*** KALI LINUX**
+
 * Note any scripts I mention can be found in my code section
 * I used my pingsweeper.sh script to upload all IP targets into a txt file called sweep.txt 
 * Then made a simple list of popular tcp ports that I put into a file called mytcpports.txt
