@@ -3,6 +3,13 @@
 * Note any scripts I mention can be found in my code section
 * I used my pingsweeper.sh script to upload all IP targets into a txt file called sweep.txt 
 * Then made a simple list of popular tcp ports that I put into a file called mytcpports.txt
-* From there we were give a pretty basic port scanning bash script that allows you to put our sweep.txt and mytcpports.txt as  
+* From there we were give a pretty basic port scanning bash script that allows you to put our sweep.txt and mytcpports.txt in our command line while calling the script that assings them as variables.  
+   * <./portscanner.sh sweep.txt mytcpports.txt
+* This will just provide us a source code listing that shows us our IP addresses and what ports are open for them. 
+* I then enhanced this script to show me error checcking, parameter and option checking 
+*  We then messed around with nmap scans 
+* You can target a specific port by typing the follow in your terminal 
+   * `sudo nmap 10.0.5.31 -p 3389` or whatever port you want to target 
+
 
 # Host Discovery 2 Overview 
