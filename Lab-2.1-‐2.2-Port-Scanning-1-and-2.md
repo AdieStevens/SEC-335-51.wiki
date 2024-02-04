@@ -1,6 +1,6 @@
 # Host Discovery 1 Overview 
 
-*** KALI LINUX**
+** KALI LINUX**
 
 * Note any scripts I mention can be found in my code section
 * I used my pingsweeper.sh script to upload all IP targets into a txt file called sweep.txt 
