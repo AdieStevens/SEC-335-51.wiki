@@ -20,3 +20,6 @@
 * First enable remote desktop services - go to system settings - remote desktop - click enable - apply - save 
 * How to run a nmap scan against the rdp tcp port 
     * `sudo nmap -p 3389 10.0.17.140`
+* Install freerdp2-x11
+   * you may run into an error so download any packages that it tells you to download in my case I had to download 
+   * `sudo apt-get install lbavcodec60`
