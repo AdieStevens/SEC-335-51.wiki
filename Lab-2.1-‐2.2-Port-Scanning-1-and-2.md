@@ -23,3 +23,5 @@
 * Install freerdp2-x11
    * you may run into an error so download any packages that it tells you to download in my case I had to download 
    * `sudo apt-get install lbavcodec60`
+* How to initiate an rdp session to your windows box
+  * `xfreerdp /v:<target_ip_or_hostname> /u:<username> /p:<password>`
