@@ -36,3 +36,9 @@
    * `sudo nmap -p 135,139,445,3389 -sV <your_windows_10_ip>`
 * Now if you want to Increase the output by running OS Detection, Version Detection, Script Scanning and traceroute against the exposed ports from your previous scan. 
    * `nmap -p 135,139,445,3389 -A --traceroute <your_windows_10_ip>`
+# Troubleshooting/Reflection
+
+* This lab was pretty straight forward 
+* Only trouble I had was installing freerdp2-x11 which you just have to install a package that it will tell you to install before trying to install the one you want 
+* On top of this just make sure you are doing your sudo command before nmap or your results will vary and not be correct
+* Also notice myself getting lazy and typing in wrong IP Addresses so just make sure you double check everything and don't get lazy!!!
