@@ -34,3 +34,5 @@
    * `sudo nmap -p 1-6000 <target address>`
 * Now if you see more then one port open and you want to run a version scan on multiple ports this is what you would type in 
    * `sudo nmap -p 135,139,445,3389 -sV <your_windows_10_ip>`
+* Now if you want to Increase the output by running OS Detection, Version Detection, Script Scanning and traceroute against the exposed ports from your previous scan. 
+   * `nmap -p 135,139,445,3389 -A --traceroute <your_windows_10_ip>`
