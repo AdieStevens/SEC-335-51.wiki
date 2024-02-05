@@ -32,3 +32,5 @@
   * `sudo nmap -p 3389 -A 10.0.17.140`
 * Now to run a nmap scan for more than 1 port 
    * `sudo nmap -p 1-6000 <target address>`
+* Now if you see more then one port open and you want to run a version scan on multiple ports this is what you would type in 
+   * `nmap -p 135,139,445,3389 -sV <your_windows_10_ip>`
