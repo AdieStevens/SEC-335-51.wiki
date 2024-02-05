@@ -30,3 +30,5 @@
 * When we add that -sV flag nmap will try and tell us what service and version is running on that specific port
 * Now if we change that -sV with a -A this will attempt to derive more information on the host and exposed service 
   * `sudo nmap -p 3389 -A 10.0.17.140`
+* Now to run a nmap scan for more than 1 port 
+   * `sudo nmap -p 1-6000 <target address>`
