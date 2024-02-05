@@ -11,9 +11,7 @@
 *  We then messed around with nmap scans 
 * You can target a specific port by typing the follow in your terminal 
    * `sudo nmap 10.0.5.31 -p 3389` or whatever port you want to target 
-* Going back to before we are going to run the command 
-   * `sudo nmap -p 3389 -sV 10.0.17.140`
-* When we add that -sV flag nmap will try and tell us what service and version is running on that specific port
+
 
 # Port Scanning 2 Overview 
 
@@ -27,3 +25,6 @@
    * `sudo apt-get install lbavcodec60`
 * How to initiate an rdp session to your windows box
   * `xfreerdp /v:<target_ip_or_hostname> /u:<username> /p:<password>`
+* Going back to before we are going to run the command 
+   * `sudo nmap -p 3389 -sV 10.0.17.140`
+* When we add that -sV flag nmap will try and tell us what service and version is running on that specific port
