@@ -1,4 +1,4 @@
-# Host Discovery 1 Overview 
+# Port Scanning 1 Overview 
 
 **KALI LINUX**
 * Note any scripts I mention can be found in my code section
@@ -13,6 +13,6 @@
    * `sudo nmap 10.0.5.31 -p 3389` or whatever port you want to target 
 
 
-# Host Discovery 2 Overview 
+# Port Scanning 2 Overview 
 
 **WINDOWS**
