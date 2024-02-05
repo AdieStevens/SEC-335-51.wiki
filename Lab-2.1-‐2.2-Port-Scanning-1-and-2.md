@@ -16,3 +16,7 @@
 # Port Scanning 2 Overview 
 
 **WINDOWS**
+
+* First enable remote desktop services - go to system settings - remote desktop - click enable - apply - save 
+* How to run a nmap scan against the rdp tcp port 
+    * `sudo nmap -p 3389 10.0.17.140`
