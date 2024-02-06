@@ -12,6 +12,6 @@
 
 * When working with git if it does not work try putting sudo in front of whatever you type 
 * Make sure ownership is under your user and not root 
-   * `ls -l` Gives files and subdirectories in your current directory and shows you the owner 
+   * `ls -l` Gives files and subdirectories in your current directory and shows you the owner and what group it belongs to 
 * To change file permission from root to user  
   * `sudo chmod :user /file.or.directory`
