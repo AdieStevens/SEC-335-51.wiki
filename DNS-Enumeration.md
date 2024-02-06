@@ -15,3 +15,5 @@
    * `ls -l` Gives files and subdirectories in your current directory and shows you the owner and what group it belongs to 
 * To change file permission from root to user  
   * `sudo chmod :user /file.or.directory`
+* To change file group from root to user 
+   * `sudo chgrp :user /file.or.directory`
