@@ -1,0 +1,17 @@
+# DNS Enumeration Class Activity Overview 
+
+* Created a script that scans against 10.0.5.0/24 network targeting the tcp port 53 associated with DNS. You can find my script in week 3 codes. 
+* Then we wanted to push these new changes to github 
+   * `git status`
+   * `git add .`
+   * `git commit -m "Week 3 Scripts" `
+   * `git push `
+
+
+# Troubleshooting
+
+* When working with git if it does not work try putting sudo in front of whatever you type 
+* Make sure ownership is under your user and not root 
+   * `ls -l` Gives files and subdirectories in your current directory and shows you the owner 
+* To change file permission from root to user  
+  * `sudo chmod :user /file.or.directory`
