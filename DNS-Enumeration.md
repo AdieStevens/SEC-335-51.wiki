@@ -19,3 +19,4 @@
    * `sudo chgrp :user /file.or.directory`
 * We can nslookup certain address by asking the dns server 10.0.5.22
    * `nslookup 10.0.5.21 10.0.5.22`
+* Then you can automate this with all different IP address in that 10.0.5 network - you can see my "dns-serverscanner.sh" script in my code
