@@ -18,3 +18,4 @@
 * To change file group from root to user 
    * `sudo chgrp :user /file.or.directory`
 * We can nslookup certain address by asking the dns server 10.0.5.22
+   * `nslookup 10.0.5.21 10.0.5.22`
