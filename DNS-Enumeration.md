@@ -6,7 +6,9 @@
    * `git add .`
    * `git commit -m "Week 3 Scripts" `
    * `git push `
-
+* We can nslookup certain address by asking the dns server 10.0.5.22
+   * `nslookup 10.0.5.21 10.0.5.22`
+* Then you can automate this with all different IP address in that 10.0.5 network - you can see my "dns-serverscanner.sh" script in my code
 
 # Troubleshooting
 
@@ -17,6 +19,3 @@
   * `sudo chmod :user /file.or.directory`
 * To change file group from root to user 
    * `sudo chgrp :user /file.or.directory`
-* We can nslookup certain address by asking the dns server 10.0.5.22
-   * `nslookup 10.0.5.21 10.0.5.22`
-* Then you can automate this with all different IP address in that 10.0.5 network - you can see my "dns-serverscanner.sh" script in my code
