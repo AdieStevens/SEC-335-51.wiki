@@ -16,3 +16,5 @@
 * Once you create this file of the combined files you can use the John the Ripper(JtR) and crack the unsahdowed files hashes.
 * To do this you need to install jtr if it is not already installed and this is the format you would use to run it 
     * `sudo john --wordlist=/path/to/wordlists.txt unshadow.txt` (the unshadow.txt is the combined /passwd and /shadow files
+* This will most likley take a long time depending on how big your wordlist you are scanning through with 
+   * You can press `enter` to see status 
