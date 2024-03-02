@@ -23,3 +23,7 @@
 * To run hashcat and output into a file called cracked_passwords.txt it would look something like this 
    * `hashcat -m 1800 -a 0 -o cracked_passwords.txt unshadow.txt wordlist.txt`
 * This will then output the cracked passwords into a file called cracked_passwords.txt
+
+# Understanding Shadow file 
+* This is a great resource to help understand the context of what you are even looking at in shadow files
+   * [Understanding Shadow File](https://www.cyberciti.biz/faq/understanding-etcshadow-file/)
