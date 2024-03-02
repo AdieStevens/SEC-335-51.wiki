@@ -18,3 +18,8 @@
     * `sudo john --wordlist=/path/to/wordlists.txt unshadow.txt` (the unshadow.txt is the combined /passwd and /shadow files
 * This will most likley take a long time depending on how big your wordlist you are scanning through with 
    * You can press `enter` to see status 
+# Crackingwith Hashcat
+* Hashcat is similar to JtR however some may argue it is quicker and more reliable 
+* To run hashcat and output into a file called cracked_passwords.txt it would look something like this 
+   * `hashcat -m 1800 -a 0 -o cracked_passwords.txt unshadow.txt wordlist.txt`
+* This will then output the cracked passwords into a file called cracked_passwords.txt
