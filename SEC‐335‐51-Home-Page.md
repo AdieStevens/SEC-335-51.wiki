@@ -24,6 +24,8 @@ Look below to navigate to the week you would like to choose.
 
 # Week 6
 
+* [[ Password Cracking ]] 
+
 # Week 7
 
 # Week 8
