@@ -4,7 +4,7 @@ Look below to navigate to the week you would like to choose.
 
 # Week 1 
 
-* [[ Passive Recon ]]
+
 
 # Week 2 
 
