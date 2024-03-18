@@ -3,7 +3,7 @@
 
 Weevely is a web shell designed for post-exploitation purposes that provides a stealthy communication channel with a compromised web server. It is commonly used by penetration testers, ethical hackers, and unfortunately, also by malicious actors in some cases. A web shell is essentially a script that can be uploaded to a web server to enable remote administration, often through a web browser interface.
 
-# Creating weevel php agent
+# Creating weevely php agent
 
 To create your weevely php agent this is the code 
   * `weevely generate <password> <filename.php>`
