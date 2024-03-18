@@ -16,6 +16,8 @@ Look below to navigate to the week you would like to choose.
 
 # Week 4
 
+* [[ Activity 4.1 ‐ Exploiting Cupcake ]] 
+
 # Week 5
 
 # Week 6
