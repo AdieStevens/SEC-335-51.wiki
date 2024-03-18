@@ -20,6 +20,8 @@ Look below to navigate to the week you would like to choose.
 
 # Week 5
 
+* [[ LAb 5.1: Password Guessing ]] 
+
 # Week 6
 
 # Week 7
