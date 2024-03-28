@@ -34,3 +34,7 @@ Look below to navigate to the week you would like to choose.
  
 * [[ Weevely ]]
 * [[ Reverse Shells ]]
+
+# Week 9
+* [[ Lab 9.2 - Exploiting Gloin ]] 
+
