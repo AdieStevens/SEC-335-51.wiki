@@ -38,3 +38,7 @@ Look below to navigate to the week you would like to choose.
 # Week 9
 * [[ Lab 9.2 - Exploiting Gloin ]] 
 
+# Week 10
+* [[ Lab 10.01 - Linux - Permission Vulnerabilities
+
+
