@@ -40,5 +40,7 @@ Look below to navigate to the week you would like to choose.
 
 # Week 10
 * [[ Lab 10.01 - Linux - Permission Vulnerabilities ]]
+* [[ Lab 10.2 - Exploiting Nancurinir ]] 
+
 
 
