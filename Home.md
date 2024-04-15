@@ -42,5 +42,7 @@ Look below to navigate to the week you would like to choose.
 * [[ Lab 10.01 - Linux - Permission Vulnerabilities ]]
 * [[ Lab 10.2 - Exploiting Nancurinir ]] 
 
+# Week 11
+* [[ Lab 11.1 - The Metasploit Framework ]] 
 
 
