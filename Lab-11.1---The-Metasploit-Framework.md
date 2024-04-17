@@ -22,9 +22,9 @@ This will help to do research on which exploits will work!
 
 After doing some research on google about "Apache httpd 2.4.52" I found that it needs to be a remote code execution exploit so that is how I knew this was the right exploit to choose
 
-Then we want to use `msfconsole` command which brings us to an interface to the Metasploit Framework. 
+**msfconsole**
 
-* From here we want to use that exploit we found earlier
+Then we want to use `msfconsole` command which brings us to an interface to the Metasploit Framework. Then use the `use` command to use our exploit we found earlier
 
 ![image](https://github.com/AdieStevens/SEC-335-51/assets/90576946/ac7b18da-1b40-4613-b628-8aa6d4bf5d3b)
 
