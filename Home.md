@@ -46,6 +46,6 @@ Look below to navigate to the week you would like to choose.
 * [[ Lab 11.1 - The Metasploit Framework ]] 
 
 # Week 12 
-* [[ Physicall Access ]]
+* [[ Physical Access ]]
 
 
