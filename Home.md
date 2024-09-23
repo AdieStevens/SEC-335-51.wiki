@@ -10,7 +10,7 @@ Look below to navigate to the week you would like to choose.
 
 * [[ Host Discovery ]]
 
-# Week 3
+# # Week 3
 
 * [[ DNS Enumeration ]] 
 
