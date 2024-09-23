@@ -2,11 +2,11 @@ Welcome to my Ethical Hacking and Pen Testing Tech Journal!
 
 Look below to navigate to the week you would like to choose.
 
-# Week 1 
+## Week 1 
 
 * [[ Passive Recon ]] 
 
-# Week 2 
+## Week 2 
 
 * [[ Host Discovery ]]
 
